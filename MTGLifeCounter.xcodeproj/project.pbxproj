@@ -7,16 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		00C013EFF7EFF23BCAF25A32 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB177A58E145097FA09AFE7 /* Intents.swift */; };
 		036CB4BE2C277BAC00446F6A /* MTGLifeCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036CB4BD2C277BAC00446F6A /* MTGLifeCounterApp.swift */; };
 		036CB4C02C277BAC00446F6A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036CB4BF2C277BAC00446F6A /* ContentView.swift */; };
 		036CB4C22C277BAE00446F6A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 036CB4C12C277BAE00446F6A /* Assets.xcassets */; };
-		036CB4C52C277BAE00446F6A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 036CB4C42C277BAE00446F6A /* Preview Assets.xcassets */; };
 		036CB4CD2C27C5CA00446F6A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 036CB4CB2C27C5CA00446F6A /* LaunchScreen.storyboard */; };
-		03F3181D2C29F4F40062A966 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 03F3181C2C29F4F40062A966 /* LICENSE.txt */; };
-		03F3181F2C29F4F90062A966 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 03F3181E2C29F4F90062A966 /* README.md */; };
-		03F318C12C2A6A360062A966 /* demo1.gif in Resources */ = {isa = PBXBuildFile; fileRef = 03F318BE2C2A6A350062A966 /* demo1.gif */; };
-		03F318C22C2A6A360062A966 /* demo2.gif in Resources */ = {isa = PBXBuildFile; fileRef = 03F318BF2C2A6A360062A966 /* demo2.gif */; };
-		03F318C32C2A6A360062A966 /* demo3.gif in Resources */ = {isa = PBXBuildFile; fileRef = 03F318C02C2A6A360062A966 /* demo3.gif */; };
+		036CB4C52C277BAE00446F6A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 036CB4C42C277BAE00446F6A /* Preview Assets.xcassets */; };
+		0BEDEBCD9BEA87F4440CE31A /* PlayerTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1294F97F181F9A0CB976F2F /* PlayerTile.swift */; };
+		A29D9B3710902CBC6198644B /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A92244912C33B5A8ED62B9F /* Model.swift */; };
+		A3CF0502D33646DCF6A33EAA /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B67689085E4A06BA860E07D2 /* HistoryView.swift */; };
+		BF30DED20A1D10C40C9BF911 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F038ED62A6AC4C8769DF3382 /* SettingsView.swift */; };
+		03C0FFEE0000000000000A02 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 03C0FFEE0000000000000A01 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +32,12 @@
 		03F318BE2C2A6A350062A966 /* demo1.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = demo1.gif; sourceTree = "<group>"; };
 		03F318BF2C2A6A360062A966 /* demo2.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = demo2.gif; sourceTree = "<group>"; };
 		03F318C02C2A6A360062A966 /* demo3.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = demo3.gif; sourceTree = "<group>"; };
+		5AB177A58E145097FA09AFE7 /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
+		6A92244912C33B5A8ED62B9F /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		B1294F97F181F9A0CB976F2F /* PlayerTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTile.swift; sourceTree = "<group>"; };
+		B67689085E4A06BA860E07D2 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		F038ED62A6AC4C8769DF3382 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		03C0FFEE0000000000000A01 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -70,8 +77,14 @@
 			children = (
 				036CB4BD2C277BAC00446F6A /* MTGLifeCounterApp.swift */,
 				036CB4BF2C277BAC00446F6A /* ContentView.swift */,
+				6A92244912C33B5A8ED62B9F /* Model.swift */,
+				B1294F97F181F9A0CB976F2F /* PlayerTile.swift */,
+				F038ED62A6AC4C8769DF3382 /* SettingsView.swift */,
+				B67689085E4A06BA860E07D2 /* HistoryView.swift */,
+				5AB177A58E145097FA09AFE7 /* Intents.swift */,
 				036CB4CB2C27C5CA00446F6A /* LaunchScreen.storyboard */,
 				036CB4C12C277BAE00446F6A /* Assets.xcassets */,
+				03C0FFEE0000000000000A01 /* PrivacyInfo.xcprivacy */,
 				036CB4C32C277BAE00446F6A /* Preview Content */,
 			);
 			path = MTGLifeCounter;
@@ -143,14 +156,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				03F3181D2C29F4F40062A966 /* LICENSE.txt in Resources */,
-				03F318C12C2A6A360062A966 /* demo1.gif in Resources */,
-				03F318C22C2A6A360062A966 /* demo2.gif in Resources */,
 				036CB4CD2C27C5CA00446F6A /* LaunchScreen.storyboard in Resources */,
-				03F3181F2C29F4F90062A966 /* README.md in Resources */,
-				03F318C32C2A6A360062A966 /* demo3.gif in Resources */,
 				036CB4C52C277BAE00446F6A /* Preview Assets.xcassets in Resources */,
 				036CB4C22C277BAE00446F6A /* Assets.xcassets in Resources */,
+				03C0FFEE0000000000000A02 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -162,6 +171,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				036CB4C02C277BAC00446F6A /* ContentView.swift in Sources */,
+				A29D9B3710902CBC6198644B /* Model.swift in Sources */,
+				0BEDEBCD9BEA87F4440CE31A /* PlayerTile.swift in Sources */,
+				BF30DED20A1D10C40C9BF911 /* SettingsView.swift in Sources */,
+				A3CF0502D33646DCF6A33EAA /* HistoryView.swift in Sources */,
+				00C013EFF7EFF23BCAF25A32 /* Intents.swift in Sources */,
 				036CB4BE2C277BAC00446F6A /* MTGLifeCounterApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -305,18 +319,18 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "\"MTGLifeCounter/Preview Content\"";
-				DEVELOPMENT_TEAM = 44LNM8FN8U;
+				DEVELOPMENT_TEAM = LP92N2QT42;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "MTG Life Counter";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Counter";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.card-games";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -325,8 +339,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ChristianLourido.MTGLifeCounter;
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = SachinAgrawal.MTGLifeCounter;
 				PRODUCT_NAME = "MTG Life Counter";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -344,18 +358,19 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "\"MTGLifeCounter/Preview Content\"";
-				DEVELOPMENT_TEAM = 44LNM8FN8U;
+				DEVELOPMENT_TEAM = LP92N2QT42;
 				ENABLE_PREVIEWS = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = LaunchScreen.storyboard;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "MTG Life Counter";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Counter";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.card-games";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -364,8 +379,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ChristianLourido.MTGLifeCounter;
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = SachinAgrawal.MTGLifeCounter;
 				PRODUCT_NAME = "MTG Life Counter";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;

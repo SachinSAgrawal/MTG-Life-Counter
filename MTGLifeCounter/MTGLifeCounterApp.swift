@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct MTGLifeCounterApp: App {
+    @StateObject private var game = Game.shared
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView().environmentObject(game)
         }
     }
 }
